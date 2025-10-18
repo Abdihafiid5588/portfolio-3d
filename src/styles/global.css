@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Sora:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    @apply min-h-full scroll-smooth;
+  }
+
+  body {
+    @apply min-h-screen bg-background text-foreground font-sans antialiased;
+    background-image:
+      radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.12), transparent 45%),
+      radial-gradient(circle at 80% 0%, rgba(99, 102, 241, 0.1), transparent 50%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+
+  ::selection {
+    @apply bg-accent text-background;
+  }
+
+  a {
+    @apply text-accent transition-colors duration-200 hover:text-accentSecondary;
+  }
+}
